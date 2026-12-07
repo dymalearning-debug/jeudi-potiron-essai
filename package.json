@@ -1,0 +1,19 @@
+{
+  "name": "jeudi-potiron",
+  "version": "1.0.0",
+  "description": "Les commandes de légumes et d'œufs du groupement Jeudi Potiron",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.2"
+  },
+  "scripts": {
+    "start": "node src/serveur.ts",
+    "test": "node --test \"tests/*.test.ts\"",
+    "types": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
