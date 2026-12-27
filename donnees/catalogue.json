@@ -1,0 +1,50 @@
+[
+  {
+    "id": "panier",
+    "nom": "Panier de légumes",
+    "producteur": "Étienne",
+    "prix": 1400
+  },
+  {
+    "id": "pommes-de-terre",
+    "nom": "Pommes de terre, 2 kg",
+    "producteur": "Étienne",
+    "prix": 360
+  },
+  {
+    "id": "carottes",
+    "nom": "Carottes, 1 kg",
+    "producteur": "Étienne",
+    "prix": 240
+  },
+  {
+    "id": "potiron",
+    "nom": "Potiron, la part de 1 kg",
+    "producteur": "Étienne",
+    "prix": 280
+  },
+  {
+    "id": "salade",
+    "nom": "Salade",
+    "producteur": "Étienne",
+    "prix": 150
+  },
+  {
+    "id": "oeufs",
+    "nom": "Œufs, boîte de 6",
+    "producteur": "Mathilde",
+    "prix": 270
+  },
+  {
+    "id": "pommes",
+    "nom": "Pommes, 2 kg",
+    "producteur": "Mathilde",
+    "prix": 420
+  },
+  {
+    "id": "jus",
+    "nom": "Jus de pomme, 1 L",
+    "producteur": "Mathilde",
+    "prix": 350
+  }
+]
