@@ -1,11 +1,9 @@
 import { PARTICIPATION, totalFamille } from './commandes.ts';
 import type { Commande, Famille, Ligne, Produit } from './types.ts';
 
-const FORMAT_EUROS = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR' });
-
-/** 360 centimes s'écrivent « 3,60 € ». */
+/** Écrit un montant en euros. */
 export function euros(centimes: number): string {
-  return FORMAT_EUROS.format(centimes / 100).replace(/\s/g, ' ');
+  return `${String(centimes / 100).replace('.', ',')} €`;
 }
 
 /** À employer pour tout texte saisi par quelqu'un. */
