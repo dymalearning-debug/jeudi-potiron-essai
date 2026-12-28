@@ -3,7 +3,11 @@ import type { Commande, Famille, Ligne, Produit } from './types.ts';
 
 /** Écrit un montant en euros. */
 export function euros(centimes: number): string {
-  return `${String(centimes / 100).replace('.', ',')} €`;
+  const montant = new Intl.NumberFormat('fr-FR', {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  }).format(centimes / 100).replaceAll('\u202f', ' ');
+  return `${montant} €`;
 }
 
 /** À employer pour tout texte saisi par quelqu'un. */
